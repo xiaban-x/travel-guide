@@ -1,0 +1,801 @@
+{
+  "磻溪S弯": [
+    "/spots/磻溪S弯_0.jpg",
+    "/spots/磻溪S弯_1.jpg",
+    "/spots/磻溪S弯_2.jpg",
+    "/spots/磻溪S弯_3.jpg"
+  ],
+  "蓝月谷": [
+    "/spots/蓝月谷_0.jpg",
+    "/spots/蓝月谷_1.jpg",
+    "/spots/蓝月谷_2.jpg"
+  ],
+  "丽江古城大水车": [
+    "/spots/丽江古城大水车_0.jpg",
+    "/spots/丽江古城大水车_1.jpg",
+    "/spots/丽江古城大水车_2.jpg",
+    "/spots/丽江古城大水车_3.jpg"
+  ],
+  "才村码头日出": [
+    "/spots/才村码头日出_0.jpg",
+    "/spots/才村码头日出_1.jpg",
+    "/spots/才村码头日出_2.jpg",
+    "/spots/才村码头日出_3.jpg"
+  ],
+  "喜洲稻田": [
+    "/spots/喜洲稻田_0.jpg",
+    "/spots/喜洲稻田_1.jpg",
+    "/spots/喜洲稻田_2.jpg",
+    "/spots/喜洲稻田_3.jpg"
+  ],
+  "云南春天": [
+    "/spots/云南春天_0.jpg",
+    "/spots/云南春天_1.jpg",
+    "/spots/云南春天_2.jpg",
+    "/spots/云南春天_3.jpg"
+  ],
+  "云南秋天": [
+    "/spots/云南秋天_0.jpg",
+    "/spots/云南秋天_1.jpg"
+  ],
+  "冰川公园4680": [
+    "/spots/冰川公园4680_0.jpg",
+    "/spots/冰川公园4680_1.jpg",
+    "/spots/冰川公园4680_2.jpg",
+    "/spots/冰川公园4680_3.jpg"
+  ],
+  "黑龙潭雪山倒影": [
+    "/spots/黑龙潭雪山倒影_0.jpg",
+    "/spots/黑龙潭雪山倒影_1.jpg",
+    "/spots/黑龙潭雪山倒影_2.jpg",
+    "/spots/黑龙潭雪山倒影_3.jpg"
+  ],
+  "洱海S弯_春": [
+    {
+      "localPath": "/spots/洱海S弯_春_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69bd2f0c000000001a029882",
+      "keyword": "大理磻溪S弯洱海春天"
+    },
+    {
+      "localPath": "/spots/洱海S弯_春_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69bd2f0c000000001a029882",
+      "keyword": "大理磻溪S弯洱海春天"
+    },
+    {
+      "localPath": "/spots/洱海S弯_春_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69bd2f0c000000001a029882",
+      "keyword": "大理磻溪S弯洱海春天"
+    },
+    {
+      "localPath": "/spots/洱海S弯_春_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69c000810000000021007071",
+      "keyword": "大理磻溪S弯洱海春天"
+    }
+  ],
+  "大理樱花_春": [
+    {
+      "localPath": "/spots/大理樱花_春_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/678f08450000000029035eb0",
+      "keyword": "大理双廊洱海樱花"
+    },
+    {
+      "localPath": "/spots/大理樱花_春_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/678f08450000000029035eb0",
+      "keyword": "大理双廊洱海樱花"
+    },
+    {
+      "localPath": "/spots/大理樱花_春_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/678f08450000000029035eb0",
+      "keyword": "大理双廊洱海樱花"
+    },
+    {
+      "localPath": "/spots/大理樱花_春_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/6977124d000000002200947d",
+      "keyword": "大理双廊洱海樱花"
+    }
+  ],
+  "喜洲稻田_春": [
+    {
+      "localPath": "/spots/喜洲稻田_春_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69b82011000000001f0071a9",
+      "keyword": "大理喜洲白族春天"
+    },
+    {
+      "localPath": "/spots/喜洲稻田_春_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69b82011000000001f0071a9",
+      "keyword": "大理喜洲白族春天"
+    },
+    {
+      "localPath": "/spots/喜洲稻田_春_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69b82011000000001f0071a9",
+      "keyword": "大理喜洲白族春天"
+    },
+    {
+      "localPath": "/spots/喜洲稻田_春_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69a58a6f000000001503214b",
+      "keyword": "大理喜洲白族春天"
+    }
+  ],
+  "丽江古城_春": [
+    {
+      "localPath": "/spots/丽江古城_春_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/680dd084000000001d004715",
+      "keyword": "丽江古城春天花开"
+    },
+    {
+      "localPath": "/spots/丽江古城_春_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/680dd084000000001d004715",
+      "keyword": "丽江古城春天花开"
+    },
+    {
+      "localPath": "/spots/丽江古城_春_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/680dd084000000001d004715",
+      "keyword": "丽江古城春天花开"
+    },
+    {
+      "localPath": "/spots/丽江古城_春_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/698dde7c000000000c0349e6",
+      "keyword": "丽江古城春天花开"
+    }
+  ],
+  "蓝月谷_春": [
+    {
+      "localPath": "/spots/蓝月谷_春_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69193e3800000000050137f5",
+      "keyword": "玉龙雪山蓝月谷宝石蓝"
+    },
+    {
+      "localPath": "/spots/蓝月谷_春_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69193e3800000000050137f5",
+      "keyword": "玉龙雪山蓝月谷宝石蓝"
+    },
+    {
+      "localPath": "/spots/蓝月谷_春_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69193e3800000000050137f5",
+      "keyword": "玉龙雪山蓝月谷宝石蓝"
+    },
+    {
+      "localPath": "/spots/蓝月谷_春_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69a6bfdc000000001d02402d",
+      "keyword": "玉龙雪山蓝月谷宝石蓝"
+    }
+  ],
+  "普达措_夏": [
+    {
+      "localPath": "/spots/普达措_夏_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68430043000000002300d00e",
+      "keyword": "普达措国家公园夏天草甸"
+    },
+    {
+      "localPath": "/spots/普达措_夏_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68430043000000002300d00e",
+      "keyword": "普达措国家公园夏天草甸"
+    },
+    {
+      "localPath": "/spots/普达措_夏_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68430043000000002300d00e",
+      "keyword": "普达措国家公园夏天草甸"
+    },
+    {
+      "localPath": "/spots/普达措_夏_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/6837066a000000000f03ad0a",
+      "keyword": "普达措国家公园夏天草甸"
+    }
+  ],
+  "泸沽湖_夏": [
+    {
+      "localPath": "/spots/泸沽湖_夏_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/686df5cf000000000d01ac23",
+      "keyword": "泸沽湖夏天蓝天"
+    },
+    {
+      "localPath": "/spots/泸沽湖_夏_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/686df5cf000000000d01ac23",
+      "keyword": "泸沽湖夏天蓝天"
+    },
+    {
+      "localPath": "/spots/泸沽湖_夏_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/686df5cf000000000d01ac23",
+      "keyword": "泸沽湖夏天蓝天"
+    },
+    {
+      "localPath": "/spots/泸沽湖_夏_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/695a47930000000022030e99",
+      "keyword": "泸沽湖夏天蓝天"
+    }
+  ],
+  "石林_夏": [
+    {
+      "localPath": "/spots/石林_夏_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69489b1b000000001b026a36",
+      "keyword": "石林风景区夏天"
+    },
+    {
+      "localPath": "/spots/石林_夏_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69489b1b000000001b026a36",
+      "keyword": "石林风景区夏天"
+    },
+    {
+      "localPath": "/spots/石林_夏_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69489b1b000000001b026a36",
+      "keyword": "石林风景区夏天"
+    },
+    {
+      "localPath": "/spots/石林_夏_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/697453290000000028022669",
+      "keyword": "石林风景区夏天"
+    }
+  ],
+  "香格里拉_夏": [
+    {
+      "localPath": "/spots/香格里拉_夏_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/6956391f000000001f004450",
+      "keyword": "香格里拉独克宗古城夏天"
+    },
+    {
+      "localPath": "/spots/香格里拉_夏_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/6956391f000000001f004450",
+      "keyword": "香格里拉独克宗古城夏天"
+    },
+    {
+      "localPath": "/spots/香格里拉_夏_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/6956391f000000001f004450",
+      "keyword": "香格里拉独克宗古城夏天"
+    },
+    {
+      "localPath": "/spots/香格里拉_夏_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/687cc9ea000000002300712a",
+      "keyword": "香格里拉独克宗古城夏天"
+    }
+  ],
+  "梅里雪山_夏": [
+    {
+      "localPath": "/spots/梅里雪山_夏_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/694129a7000000001e00a9f6",
+      "keyword": "梅里雪山日出金字塔峰"
+    },
+    {
+      "localPath": "/spots/梅里雪山_夏_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/694129a7000000001e00a9f6",
+      "keyword": "梅里雪山日出金字塔峰"
+    },
+    {
+      "localPath": "/spots/梅里雪山_夏_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/694129a7000000001e00a9f6",
+      "keyword": "梅里雪山日出金字塔峰"
+    },
+    {
+      "localPath": "/spots/梅里雪山_夏_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/6949281c000000001e00b98f",
+      "keyword": "梅里雪山日出金字塔峰"
+    }
+  ],
+  "香格里拉秋_秋": [
+    {
+      "localPath": "/spots/香格里拉秋_秋_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/690c797400000000040019c7",
+      "keyword": "香格里拉秋天金黄杨树林"
+    },
+    {
+      "localPath": "/spots/香格里拉秋_秋_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/690c797400000000040019c7",
+      "keyword": "香格里拉秋天金黄杨树林"
+    },
+    {
+      "localPath": "/spots/香格里拉秋_秋_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/690c797400000000040019c7",
+      "keyword": "香格里拉秋天金黄杨树林"
+    },
+    {
+      "localPath": "/spots/香格里拉秋_秋_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/67262443000000001b02e42b",
+      "keyword": "香格里拉秋天金黄杨树林"
+    }
+  ],
+  "普达措秋_秋": [
+    {
+      "localPath": "/spots/普达措秋_秋_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68fca250000000000300e7a5",
+      "keyword": "普达措国家公园秋天红叶"
+    },
+    {
+      "localPath": "/spots/普达措秋_秋_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68fca250000000000300e7a5",
+      "keyword": "普达措国家公园秋天红叶"
+    },
+    {
+      "localPath": "/spots/普达措秋_秋_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68fca250000000000300e7a5",
+      "keyword": "普达措国家公园秋天红叶"
+    },
+    {
+      "localPath": "/spots/普达措秋_秋_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/691bb1320000000005012c8b",
+      "keyword": "普达措国家公园秋天红叶"
+    }
+  ],
+  "丽江黑龙潭_秋": [
+    {
+      "localPath": "/spots/丽江黑龙潭_秋_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/695200a2000000001e0204c1",
+      "keyword": "丽江黑龙潭玉龙雪山倒影"
+    },
+    {
+      "localPath": "/spots/丽江黑龙潭_秋_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/695200a2000000001e0204c1",
+      "keyword": "丽江黑龙潭玉龙雪山倒影"
+    },
+    {
+      "localPath": "/spots/丽江黑龙潭_秋_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/695200a2000000001e0204c1",
+      "keyword": "丽江黑龙潭玉龙雪山倒影"
+    },
+    {
+      "localPath": "/spots/丽江黑龙潭_秋_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/692c33df000000001d03f203",
+      "keyword": "丽江黑龙潭玉龙雪山倒影"
+    }
+  ],
+  "洱海日落_秋": [
+    {
+      "localPath": "/spots/洱海日落_秋_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69a8ea46000000002203b063",
+      "keyword": "大理洱海才村码头日出"
+    },
+    {
+      "localPath": "/spots/洱海日落_秋_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69a8ea46000000002203b063",
+      "keyword": "大理洱海才村码头日出"
+    },
+    {
+      "localPath": "/spots/洱海日落_秋_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69a8ea46000000002203b063",
+      "keyword": "大理洱海才村码头日出"
+    },
+    {
+      "localPath": "/spots/洱海日落_秋_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68da6f58000000001300d5e5",
+      "keyword": "大理洱海才村码头日出"
+    }
+  ],
+  "泸沽湖秋_秋": [
+    {
+      "localPath": "/spots/泸沽湖秋_秋_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68d8d9e0000000001101d730",
+      "keyword": "泸沽湖秋天芦苇"
+    },
+    {
+      "localPath": "/spots/泸沽湖秋_秋_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68d8d9e0000000001101d730",
+      "keyword": "泸沽湖秋天芦苇"
+    },
+    {
+      "localPath": "/spots/泸沽湖秋_秋_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68d8d9e0000000001101d730",
+      "keyword": "泸沽湖秋天芦苇"
+    },
+    {
+      "localPath": "/spots/泸沽湖秋_秋_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68e26a66000000000700fa64",
+      "keyword": "泸沽湖秋天芦苇"
+    }
+  ],
+  "玉龙雪山_冬": [
+    {
+      "localPath": "/spots/玉龙雪山_冬_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/692ec78d000000001902561a",
+      "keyword": "玉龙雪山冰川公园4680"
+    },
+    {
+      "localPath": "/spots/玉龙雪山_冬_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/692ec78d000000001902561a",
+      "keyword": "玉龙雪山冰川公园4680"
+    },
+    {
+      "localPath": "/spots/玉龙雪山_冬_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/692ec78d000000001902561a",
+      "keyword": "玉龙雪山冰川公园4680"
+    },
+    {
+      "localPath": "/spots/玉龙雪山_冬_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69229146000000001b020c94",
+      "keyword": "玉龙雪山冰川公园4680"
+    }
+  ],
+  "翠湖红嘴鸥_冬": [
+    {
+      "localPath": "/spots/翠湖红嘴鸥_冬_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/692c5224000000001f00ad92",
+      "keyword": "昆明翠湖红嘴鸥冬天"
+    },
+    {
+      "localPath": "/spots/翠湖红嘴鸥_冬_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/692c5224000000001f00ad92",
+      "keyword": "昆明翠湖红嘴鸥冬天"
+    },
+    {
+      "localPath": "/spots/翠湖红嘴鸥_冬_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/692c5224000000001f00ad92",
+      "keyword": "昆明翠湖红嘴鸥冬天"
+    },
+    {
+      "localPath": "/spots/翠湖红嘴鸥_冬_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/693d79c5000000001e03762d",
+      "keyword": "昆明翠湖红嘴鸥冬天"
+    }
+  ],
+  "大理冬天_冬": [
+    {
+      "localPath": "/spots/大理冬天_冬_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68fca0b70000000003037408",
+      "keyword": "大理古城冬天温暖"
+    },
+    {
+      "localPath": "/spots/大理冬天_冬_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68fca0b70000000003037408",
+      "keyword": "大理古城冬天温暖"
+    },
+    {
+      "localPath": "/spots/大理冬天_冬_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68fca0b70000000003037408",
+      "keyword": "大理古城冬天温暖"
+    },
+    {
+      "localPath": "/spots/大理冬天_冬_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/693e7906000000001d03c8d1",
+      "keyword": "大理古城冬天温暖"
+    }
+  ],
+  "丽江古城_冬": [
+    {
+      "localPath": "/spots/丽江古城_冬_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/684d8eaf0000000022028bbf",
+      "keyword": "丽江古城雪景冬天"
+    },
+    {
+      "localPath": "/spots/丽江古城_冬_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/684d8eaf0000000022028bbf",
+      "keyword": "丽江古城雪景冬天"
+    },
+    {
+      "localPath": "/spots/丽江古城_冬_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/684d8eaf0000000022028bbf",
+      "keyword": "丽江古城雪景冬天"
+    },
+    {
+      "localPath": "/spots/丽江古城_冬_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69097f2300000000050028bb",
+      "keyword": "丽江古城雪景冬天"
+    }
+  ],
+  "冰川公园_冬": [
+    {
+      "localPath": "/spots/冰川公园_冬_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/699d0a43000000000b011944",
+      "keyword": "玉龙雪山冰川公园雪季"
+    },
+    {
+      "localPath": "/spots/冰川公园_冬_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/699d0a43000000000b011944",
+      "keyword": "玉龙雪山冰川公园雪季"
+    },
+    {
+      "localPath": "/spots/冰川公园_冬_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/699d0a43000000000b011944",
+      "keyword": "玉龙雪山冰川公园雪季"
+    },
+    {
+      "localPath": "/spots/冰川公园_冬_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/69bf7068000000002800940e",
+      "keyword": "玉龙雪山冰川公园雪季"
+    }
+  ],
+  "洱海才村码头": [
+    {
+      "localPath": "/spots/洱海才村码头_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/699a9e8b000000001b01cc97",
+      "keyword": "大理洱海才村码头日出"
+    },
+    {
+      "localPath": "/spots/洱海才村码头_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/699a9e8b000000001b01cc97",
+      "keyword": "大理洱海才村码头日出"
+    },
+    {
+      "localPath": "/spots/洱海才村码头_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/699a9e8b000000001b01cc97",
+      "keyword": "大理洱海才村码头日出"
+    },
+    {
+      "localPath": "/spots/洱海才村码头_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68da6f58000000001300d5e5",
+      "keyword": "大理洱海才村码头日出"
+    }
+  ],
+  "丽江大水车": [
+    {
+      "localPath": "/spots/丽江大水车_xhs_0.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/697f509f0000000022031b5b",
+      "keyword": "丽江古城大水车夜景"
+    },
+    {
+      "localPath": "/spots/丽江大水车_xhs_1.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/697f509f0000000022031b5b",
+      "keyword": "丽江古城大水车夜景"
+    },
+    {
+      "localPath": "/spots/丽江大水车_xhs_2.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/697f509f0000000022031b5b",
+      "keyword": "丽江古城大水车夜景"
+    },
+    {
+      "localPath": "/spots/丽江大水车_xhs_3.jpg",
+      "platform": "xiaohongshu",
+      "platformLabel": "小红书",
+      "platformIcon": "📕",
+      "postUrl": "https://www.xiaohongshu.com/explore/68e3def0000000000302eb9b",
+      "keyword": "丽江古城大水车夜景"
+    }
+  ]
+}
